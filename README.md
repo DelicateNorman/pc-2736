@@ -15,3 +15,9 @@ pandoc submission/proof.md --number-sections -s -V geometry:margin=0.8in -V font
 ~~~
 
 Tools included OpenAI Codex (gpt-6.3-astra high), Python, Pandoc, pdfLaTeX, Poppler, curl, GitHub tools and web search.
+
+## Development session
+
+[Redacted session](trace/session.jsonl) · [Manifest and omissions](trace/manifest.json)
+
+Event 13 contains the public PC-2736 problem statement as retrieved. The early source lookups and event 11 precede the switch from a direct curvature estimate to a harmonic derivative. Event 14 gives the actual proof draft, and 23 gives the original log, including a fixed-disk Poisson kernel check and the three-zero negative control. The two file hashes in event 24 match the submitted proof and PDF. This is a partial pc-trace/1 export of the original development session, with UTC times. The final manuscript supersedes the drafts and exploratory calculations. The session contains archival commands, not instructions for reproduction. Unrelated tasks, private data, internal context and separate reviews are excluded. OpenAI Codex (gpt-6.3-astra xhigh) prepared and checked this export.
